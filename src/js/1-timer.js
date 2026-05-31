@@ -26,7 +26,7 @@ const options = {
   onClose(selectedDates) {
       const selectedDate = selectedDates[0];
       if (selectedDate <= new Date()) {
-        
+        startBtn.disabled = true;
         iziToast.error({
           title: 'Error',
             message: 'Please choose a date in the future',
